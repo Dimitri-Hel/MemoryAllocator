@@ -1,0 +1,17 @@
+# Visual Studio cache
+.vs/
+*.user
+*.VC.db
+*.opendb
+
+# Build output
+x64/
+Debug/
+Release/
+build/
+out/
+
+# Object files
+*.obj
+*.exe
+*.log
